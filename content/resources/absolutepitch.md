@@ -5,8 +5,6 @@ description: This resource provides information on the topic of AP acquisition, 
 file: /courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/55e2a1d8e5f54791fde4edf63575524e_absolutepitch.pdf
 file_size: 71631
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -43,7 +43,6 @@
     "website": "hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005"
   },
   "course_title": "Brain Mechanisms for Hearing and Speech",
-  "hide_download": true,
   "course_description": "An advanced course covering anatomical, physiological, behavioral, and computational studies of the central nervous system relevant to speech and hearing. Students learn primarily by discussions of scientific papers on topics of current interest. Recent topics include cell types and neural circuits in the auditory brainstem, organization and processing in the auditory cortex, auditory reflexes and descending systems, functional imaging of the human auditory system, quantitative methods for relating neural responses to behavior, speech motor control, cortical representation of language, and auditory learning in songbirds.\n",
   "department_numbers": [
     "HST",
@@ -55,7 +54,6 @@
     "content": "07184139-f2cd-1022-b64b-e0e037418897",
     "website": "hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Lecture Notes"
   ],

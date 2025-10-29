@@ -5,8 +5,6 @@ description: This resource provides information on what the foxp2 gene can tell 
 file: /courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/894759cb52006c21a26fe73383f53b25_foxp2.pdf
 file_size: 136381
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

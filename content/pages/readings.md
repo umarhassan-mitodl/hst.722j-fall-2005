@@ -2,8 +2,6 @@
 content_type: page
 description: Reading section lists the suggested readings for the course as per the
   topics covered in the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -263,13 +261,13 @@ Furukawa, S., and J. C. Middlebrooks. "Cortical representation of auditory space
 
 _Further Reading_
 
-[![Buy at MIT Press](/images/mp_logo.gif)](https://mitpress.mit.edu/9780262681087) Rieke, F., D. Warland, de Ruyter Van Steveninck, and W. Bialek. _Spikes_. MIT Press. 1999. ISBN: 9780262681087. (A remarkably clear introduction to the application of information theory to neuroscience.)
+{{% resource_link "caa5c44b-0648-4603-9c8b-008cee7ad819" "![Buy at MIT Press](/images/mp_logo.gif)" %}} Rieke, F., D. Warland, de Ruyter Van Steveninck, and W. Bialek. _Spikes_. MIT Press. 1999. ISBN: 9780262681087. (A remarkably clear introduction to the application of information theory to neuroscience.)
 
 Middlebrooks, J. C, L. Xu, S. Furukawa, and E. A. Macpherson. "Cortical neurons that localize sounds." _Neuroscientist_ 8 (2002): 73-83. (Gives an overview of Middlebrook's work on cortical coding of sound location. Background for the assigned Furukawa and Middlebrooks paper.)
 
 Borst, A., and F. E. Theunissen. "Information theory and neural coding." _Nat Neurosci_ 2 (1999): 947-57. (A more detailed introduction to information theory than that given by Buracas and Albright.)
 
-Johnson, D. H. "Dialogue concerning neural coding and information theory." August 2003. ([PDF](http://www-ece.rice.edu/~dhj/dialog.pdf)) (Unpublished document.) (Discusses the difficulties of applying Shannon information theory to studies of neural coding.)
+Johnson, D. H. "Dialogue concerning neural coding and information theory." August 2003. ({{% resource_link "1f29dcdb-465b-48bc-a590-2317e35263f3" "PDF" %}}) (Unpublished document.) (Discusses the difficulties of applying Shannon information theory to studies of neural coding.)
 
 Hsu, A., S. M. Woolley, T. E. Fremouw, and F. E. Theunissen. "Modulation power and phase spectrum of natural sounds enhance neural encoding performed by single auditory neurons." _J Neurosci_ 24 (2004): 9201-11. (Application of the information theoretic approach outlined in "Spikes" to the auditory system of the song bird.)
 

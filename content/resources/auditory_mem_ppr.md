@@ -9,8 +9,6 @@ description: This resource provides information on the topic of psychophysical s
 file: /courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/28f8c1266c107577c0b0130aee7cdef1_auditory_mem_ppr.pdf
 file_size: 59929
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

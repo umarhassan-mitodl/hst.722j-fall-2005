@@ -7,8 +7,6 @@ description: This resource provides information on the topics of conditional pro
 file: /courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/3ae399383f63819b256e3e6c39322bde_4_quantitative.pdf
 file_size: 750329
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

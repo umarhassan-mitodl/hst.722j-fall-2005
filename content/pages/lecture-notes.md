@@ -2,8 +2,6 @@
 content_type: page
 description: The lecture notes section lists a few of lecture notes files as per the
   topics covered in the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

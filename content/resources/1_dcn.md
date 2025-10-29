@@ -6,8 +6,6 @@ description: This resource provides information on the topics of overview of the
 file: /courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/3641c2cca622067d967b85f7bc4be679_1_dcn.pdf
 file_size: 1720602
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

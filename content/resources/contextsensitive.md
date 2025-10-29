@@ -7,8 +7,6 @@ description: This resource provides information on the topic of long lasting mod
 file: /courses/hst-722j-brain-mechanisms-for-hearing-and-speech-fall-2005/7b27d730ddbb95208f07ac76d746be4e_contextsensitive.pdf
 file_size: 84511
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
